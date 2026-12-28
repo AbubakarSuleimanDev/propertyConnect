@@ -507,13 +507,12 @@ are:
 Full-Stack Software Developer\
 Abuja, Nigeria
 
--   GitHub: https://github.com/Danshehuisah/
+-   GitHub: https://github.com/AbubakarSuleimanDev/
 -   Portfolio: https://abubakarsuleimandev-portfolio.vercel.app
 
-### Product / development brand
+### View the live website here
 
-**Code Brainiac**\
-Building Intelligent Digital Solutions
+**Property Connect:** https://propertyconnect.gt.tc/
 
 ------------------------------------------------------------------------
 
