@@ -220,7 +220,7 @@ Abuja, Nigeria
 
 - GitHub: [AbubakarSuleimanDev](https://github.com/AbubakarSuleimanDev)
 - Project repository: [Property Connect Repo](https://github.com/AbubakarSuleimanDev/propertyConnect)
-- Project is live at: [Property Connect website](https://propertyconnect.gt.tc/)
+- Project is live at: [Property Connect Website](https://propertyconnect.gt.tc/)
 
 ---
 
