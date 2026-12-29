@@ -197,21 +197,6 @@ The project does not claim to include payment processing, escrow, identity verif
 - Connecting frontend interfaces to WordPress application logic.
 - Testing and deploying a multi-page WordPress application.
 
-## Screenshots
-
-Add clear screenshots of the working project to a `screenshots/` directory and update the image paths below.
-
-| Screen | Screenshot |
-|---|---|
-| Homepage | `screenshots/homepage.png` |
-| Property listings | `screenshots/property-listings.png` |
-| Property details | `screenshots/property-details.png` |
-| Member dashboard | `screenshots/member-dashboard.png` |
-| Property submission or editing | `screenshots/property-management.png` |
-| WordPress administration | `screenshots/admin.png` |
-
-Remove any screenshot row for a workflow that is not available in the version being demonstrated. Ensure screenshots do not expose private user information.
-
 ## Author
 
 **Abubakar Suleiman**  
